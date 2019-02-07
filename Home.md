@@ -1,4 +1,4 @@
-Welcome to the CPFEM wiki!
+Welcome to the Crystal plasticity wiki!
 
 
 # Folders
